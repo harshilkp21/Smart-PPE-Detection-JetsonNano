@@ -1,0 +1,6 @@
+echo "ultralytics
+opencv-python
+numpy
+smtplib
+ssl
+email" > requirements.txt
